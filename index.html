@@ -41,7 +41,7 @@ main{max-width:1060px;margin:auto;padding:28px 16px 60px}section.tab{display:non
 <p class="lead">In the Sinlot family, power arrives on your eighteenth birthday. Jack's birthday is today. So far, nothing.</p>
 <div class="row"><a class="btn" href="#read">Read Chapter 1</a><a class="btn alt" href="https://discord.gg/vHhV9rKnXu" target="_blank" rel="noopener">Join the Discord</a><a class="btn alt" href="https://forms.gle/tT5UuZ5NX2BYnmK97" target="_blank" rel="noopener">Apply to the team</a></div></div>
 <img class="art" src="trio.jpg" alt="Key art: three characters against a red background"></div>
-<div class="grid strip"><div class="card"><h3>11 Volumes</h3>The complete series, 217 chapters.</div>
+<div class="grid strip"><div class="card"><h3>10 Volumes</h3>The complete series, 175 chapters.</div>
 <div class="card"><h3>Monsters for hire</h3>Saving the city is a business, and the invoice is large.</div>
 <div class="card"><h3>Action and romance</h3>Blood blades, forehead flicks and park dates.</div></div>
 </section>
@@ -162,10 +162,10 @@ details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font:400 20px
 </div>
 </section>
 </main>
-<footer style="border-top:1px solid var(--line);padding:24px 16px;text-align:center;color:var(--dim)"><img src="emblem.svg" alt="" style="width:56px;margin:0 auto 8px">Anything But A Hero · Jack Jayvian · Made by Scrunkin Studios<p>Some parts are rated 16+ for flirting.</p></footer>
+<footer style="border-top:1px solid var(--line);padding:24px 16px;text-align:center;color:var(--dim)"><img src="emblem.svg" alt="" style="width:56px;margin:0 auto 8px">Anything But A Hero · Jack Jayvian · Made by Scrunkin Studios<p>Some parts are rated 16+ for flirting and implied intimacy.</p></footer>
 <script>
 const $=i=>document.getElementById(i);
-[["Volume 1",21],["The Siege",22],["The Way Home",24],["Zues",19],["The Last Act",17],["Every Chair",18],["The Welder's Son",16],["Days Off",17],["Glitch",21],["Just Us",14],["One World",28]].forEach(([t,n],i)=>{$("vols").insertAdjacentHTML("beforeend",`<div class="vol"><b>${String(i+1).padStart(2,"0")}</b><span class="d">${i?t:"Where it begins"}</span><span>${n} chapters</span></div>`)});
+[["Volume 1",19],["The Siege",17],["The Way Home",22],["Zues",15],["The Last Act",15],["Every Chair",15],["The Welder's Son",14],["Glitch",17],["Just Us",15],["One World",26]].forEach(([t,n],i)=>{$("vols").insertAdjacentHTML("beforeend",`<div class="vol"><b>${String(i+1).padStart(2,"0")}</b><span class="d">${i?t:"Where it begins"}</span><span>${n} chapters</span></div>`)});
 const names=["home","story","read","world","fanart","characters","volumes","gallery","news","team","join","games","extras"];
 function route(){let h=location.hash.slice(1);if(!names.includes(h))h="home";names.forEach(n=>$("t-"+n).classList.toggle("on",n==h));document.querySelectorAll("nav a").forEach(a=>a.hash=="#"+h?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));scrollTo(0,0)}
 addEventListener("hashchange",route);route();
